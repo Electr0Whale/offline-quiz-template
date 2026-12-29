@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "示例课程 · 离线刷题",
+    "courseName": "示例课程"
+  },
+  "chapters": [
+    "第一章 示例模块",
+    "第二章 进阶模块"
+  ],
+  "sections": [
+    {
+      "id": "a_type",
+      "type": "single",
+      "title": "一、单选题",
+      "badge": "单选",
+      "examRef": "",
+      "description": "",
+      "defaultScore": 1,
+      "questions": [
+        {
+          "id": "demo-c01-a01",
+          "chapter": "第一章 示例模块",
+          "sourceRef": "第一章 · 1",
+          "difficulty": "中等",
+          "stem": "示例单选题：以下哪个选项是正确的？",
+          "options": [
+            { "key": "A", "text": "示例选项 A" },
+            { "key": "B", "text": "示例选项 B（正确）" },
+            { "key": "C", "text": "示例选项 C" },
+            { "key": "D", "text": "示例选项 D" },
+            { "key": "E", "text": "示例选项 E" }
+          ],
+          "answer": "B",
+          "analysis": "这里填写解析，支持 **加粗**、无序列表和 GFM 表格。"
+        }
+      ]
+    },
+    {
+      "id": "b_type",
+      "type": "single",
+      "title": "二、配伍选择题",
+      "badge": "配伍",
+      "examRef": "",
+      "description": "",
+      "defaultScore": 1,
+      "questions": [
+        {
+          "id": "demo-c01-b01",
+          "chapter": "第一章 示例模块",
+          "sourceRef": "第一章 · B1",
+          "difficulty": "中等",
+          "stem": "示例配伍题小题：与选项 A 对应的描述是",
+          "options": [
+            { "key": "A", "text": "备选答案 A" },
+            { "key": "B", "text": "备选答案 B" },
+            { "key": "C", "text": "备选答案 C" },
+            { "key": "D", "text": "备选答案 D" },
+            { "key": "E", "text": "备选答案 E" }
+          ],
+          "answer": "A",
+          "analysis": "共用备选答案建议展开写入每道小题的 options 中，便于乱序作答。"
+        }
+      ]
+    },
+    {
+      "id": "term_wb",
+      "type": "term",
+      "title": "三、名词解释",
+      "badge": "名解",
+      "examRef": "",
+      "description": "",
+      "defaultScore": 3,
+      "questions": [
+        {
+          "id": "demo-c01-t01",
+          "chapter": "第一章 示例模块",
+          "sourceRef": "第一章 · 名解1",
+          "difficulty": "高频核心",
+          "stem": "示例名词",
+          "answer": "这里填写名词的完整定义与核心特征。",
+          "keyPoints": ["核心定义", "关键特征"]
+        }
+      ]
+    },
+    {
+      "id": "fill_wb",
+      "type": "short",
+      "title": "四、填空题",
+      "badge": "填空",
+      "examRef": "",
+      "description": "",
+      "defaultScore": 1,
+      "questions": [
+        {
+          "id": "demo-c02-f01",
+          "chapter": "第二章 进阶模块",
+          "sourceRef": "第二章 · 填空1",
+          "difficulty": "中等",
+          "stem": "示例填空题包含第 ______ 空和第 ______ 空。",
+          "answer": "（1）答案一\n（2）答案二",
+          "keyPoints": ["答案一", "答案二"]
+        }
+      ]
+    },
+    {
+      "id": "short_wb",
+      "type": "short",
+      "title": "五、简答题",
+      "badge": "简答",
+      "examRef": "",
+      "description": "",
+      "defaultScore": 5,
+      "questions": [
+        {
+          "id": "demo-c02-s01",
+          "chapter": "第二章 进阶模块",
+          "sourceRef": "第二章 · 简答1",
+          "difficulty": "高频核心",
+          "stem": "示例简答题：简述对象甲与对象乙的主要区别。",
+          "answer": "要点如下：\n\n- 要点一：支持无序列表\n- 要点二：支持 **加粗** 强调\n\n| 比较项 | 甲 | 乙 |\n| --- | --- | --- |\n| 指标一 | 值 1 | 值 2 |\n| 指标二 | 值 3 | 值 4 |",
+          "keyPoints": ["指标一差异", "指标二差异"]
+        }
+      ]
+    },
+    {
+      "id": "case_wb",
+      "type": "essay",
+      "title": "六、综合分析题",
+      "badge": "综合",
+      "examRef": "",
+      "description": "",
+      "defaultScore": 10,
+      "questions": [
+        {
+          "id": "demo-c02-e01",
+          "chapter": "第二章 进阶模块",
+          "sourceRef": "第二章 · 综合1",
+          "difficulty": "高频核心",
+          "stem": "【材料】这里填写材料或案例摘要。\n请按序号回答：\n（1）第一问？\n（2）第二问？",
+          "subQuestions": [
+            "（1）第一问？",
+            "（2）第二问？"
+          ],
+          "answer": "（1）第一问参考答案。\n\n（2）第二问参考答案。",
+          "keyPoints": ["第一问要点", "第二问要点"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Electr0Whale/offline-quiz-template/schemas/quiz-data.schema.json",
+  "title": "Offline Quiz Data",
+  "description": "Schema for window.QUIZ_DATA used by templates/quiz-template.html",
+  "type": "object",
+  "required": ["meta", "chapters", "sections"],
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["title", "courseName"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "courseName": { "type": "string", "minLength": 1 }
+      }
+    },
+    "chapters": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "title", "badge", "questions"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]+$"
+          },
+          "type": {
+            "type": "string",
+            "enum": ["single", "single_case", "term", "short", "essay"]
+          },
+          "title": { "type": "string", "minLength": 1 },
+          "badge": { "type": "string", "minLength": 1 },
+          "examRef": { "type": "string" },
+          "description": { "type": "string" },
+          "defaultScore": { "type": "number", "minimum": 0 },
+          "questions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "chapter", "stem", "answer"],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_-]+$"
+                },
+                "chapter": { "type": "string", "minLength": 1 },
+                "sourceRef": { "type": "string" },
+                "difficulty": { "type": "string" },
+                "stem": { "type": "string", "minLength": 1 },
+                "options": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "type": "object",
+                    "required": ["key", "text"],
+                    "additionalProperties": false,
+                    "properties": {
+                      "key": { "type": "string", "pattern": "^[A-Z]$" },
+                      "text": { "type": "string", "minLength": 1 }
+                    }
+                  }
+                },
+                "answer": { "type": "string", "minLength": 1 },
+                "analysis": { "type": "string" },
+                "termEn": { "type": "string" },
+                "termZh": { "type": "string" },
+                "subQuestions": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": { "type": "string", "minLength": 1 }
+                },
+                "keyPoints": {
+                  "type": "array",
+                  "items": { "type": "string", "minLength": 1 }
+                },
+                "pitfall": { "type": "string" },
+                "memoryTip": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
